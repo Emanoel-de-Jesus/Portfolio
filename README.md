@@ -29,16 +29,6 @@ Apresentação pessoal em formato README, com minha trajetória, tecnologias, in
 
 [Ver repositório no GitHub](https://github.com/Emanoel-de-Jesus/Emanoel-de-Jesus)
 
-## Executar localmente
-
-Não é necessário instalar dependências. Na pasta do projeto, inicie um servidor local:
-
-```bash
-python -m http.server 8000
-```
-
-Depois, abra [http://localhost:8000](http://localhost:8000) no navegador. Como alternativa, use a extensão Live Server no Visual Studio Code.
-
 ## Estrutura
 
 ```text
