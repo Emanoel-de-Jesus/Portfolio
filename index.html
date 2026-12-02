@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101116">
+  <meta name="description" content="Portfólio de Emanoel de Jesus Barbosa Santos, estudante de Análise e Desenvolvimento de Sistemas e aprendiz de tecnologia.">
+  <title>Emanoel de Jesus — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progresso-pagina" aria-hidden="true"><span id="barra-progresso"></span></div>
+  <header class="cabecalho">
+    <nav class="navegacao container" aria-label="Navegação principal">
+      <a class="marca" href="#inicio" aria-label="Emanoel, início"><span class="marca-simbolo">&lt;/&gt;</span><span>emanoel<span class="marca-ponto">.</span></span></a>
+      <button class="botao-menu" id="botao-menu" type="button" aria-expanded="false" aria-controls="links-menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <div class="links-menu" id="links-menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a class="link-contato" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="inicio">
+      <div class="hero-texto">
+        <p class="sobretitulo"><span class="ponto-status"></span> Estudante de ADS &amp; aprendiz de tecnologia</p>
+        <h1>Oi, eu sou<br><span class="texto-destaque">Emanoel.</span></h1>
+        <p class="hero-descricao">Estou aprendendo a transformar ideias em soluções — uma linha de código de cada vez.</p>
+        <div class="hero-acoes">
+          <a class="botao botao-principal" href="#projetos">Conheça meus projetos <span aria-hidden="true">↓</span></a>
+          <a class="link-simples" href="#sobre">Um pouco sobre mim <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-redes" aria-label="Redes profissionais">
+          <a href="https://github.com/Emanoel-de-Jesus" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <span class="separador">/</span>
+          <a href="https://www.linkedin.com/in/emanoel-de-jesus-barbosa-santos-/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Foto e apresentação">
+        <div class="aura aura-um"></div>
+        <div class="aura aura-dois"></div>
+        <div class="foto-moldura">
+          <img class="foto-perfil" src="assets/emanoel.png" alt="Foto de Emanoel de Jesus Barbosa Santos">
+          <span class="foto-etiqueta"><span class="ponto-status"></span> aberto a oportunidades</span>
+        </div>
+        <div class="cartao-codigo" aria-label="Um pequeno exemplo de código JavaScript">
+          <div class="codigo-topo"><span class="bolinhas"><i></i><i></i><i></i></span><span>sobre-mim.js</span><span class="codigo-mais">•••</span></div>
+          <pre><code><span class="codigo-fraco">const</span> <span class="codigo-variavel">meuObjetivo</span> = {
+  <span class="codigo-chave">aprender</span>: <span class="codigo-valor">"sempre"</span>,
+  <span class="codigo-chave">praticar</span>: <span class="codigo-valor">"todo dia"</span>,
+  <span class="codigo-chave">proximoPasso</span>: <span class="codigo-valor">"<span id="palavra-digitada">construir</span>"</span><span class="cursor-codigo" aria-hidden="true"></span>
+};</code></pre>
+        </div>
+        <span class="decoracao decoracao-asterisco" aria-hidden="true">✳</span>
+        <span class="decoracao decoracao-chave" aria-hidden="true">{ }</span>
+      </div>
+      <a class="indicador-rolagem" href="#sobre"><span></span> role para conhecer</a>
+    </section>
+
+    <section class="secao sobre" id="sobre">
+      <div class="container">
+        <div class="cabecalho-secao revelar">
+          <p class="sobretitulo">01 / um pouco sobre mim</p>
+          <h2>Curioso por natureza.<br><span class="texto-destaque">Desenvolvedor em construção.</span></h2>
+        </div>
+        <div class="sobre-grade">
+          <div class="sobre-texto revelar">
+            <p>Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong> e estou no começo da minha jornada na programação. Gosto de entender como as coisas funcionam e transformar problemas em passos mais simples.</p>
+            <p>No trabalho, aprendi bastante sobre organização, dados e tecnologia no dia a dia. Agora levo essa curiosidade também para o código: estudo, testo, erro, ajusto e tento de novo.</p>
+            <p>Gosto de tirar ideias do papel e mostrar o que estou construindo. Alguns projetos também contam com apoio de IA — e deixo isso claro por aqui.</p>
+            <a class="link-simples link-cv" href="mailto:Emanoeljesus610@gmail.com?subject=Vamos%20conversar">Pode falar comigo <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="sobre-destaques revelar">
+            <article class="destaque-card">
+              <span class="destaque-icone" aria-hidden="true">⌘</span>
+              <div><h3>Criar soluções</h3><p>Projetos que conectam tecnologia, ideias e problemas reais.</p></div>
+            </article>
+            <article class="destaque-card">
+              <span class="destaque-icone" aria-hidden="true">↗</span>
+              <div><h3>Organizar para resolver</h3><p>Experiência real com gestão de dados, acessos e processos.</p></div>
+            </article>
+            <article class="destaque-card">
+              <span class="destaque-icone" aria-hidden="true">♡</span>
+              <div><h3>Continuar evoluindo</h3><p>Curiosidade, consistência e vontade de aprender mais.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao tecnologias" id="tecnologias">
+      <div class="container">
+        <div class="cabecalho-secao revelar">
+          <p class="sobretitulo">02 / minha caixa de ferramentas</p>
+          <h2>O que estou <span class="texto-destaque">aprendendo.</span></h2>
+          <p class="secao-intro">Ainda estou construindo minha base — estas são as ferramentas que fazem parte do meu caminho agora.</p>
+        </div>
+        <div class="tecnologias-grade">
+          <article class="tecnologia-card tecnologia-principal revelar">
+            <span class="tecnologia-numero">01</span><span class="tecnologia-icone" aria-hidden="true">JS</span>
+            <h3>JavaScript</h3><p>Fundamentos, lógica e interação com a página.</p>
+            <span class="tecnologia-nivel">Estudando e praticando</span>
+          </article>
+          <article class="tecnologia-card revelar">
+            <span class="tecnologia-numero">02</span><span class="tecnologia-icone icone-html" aria-hidden="true">&lt;/&gt;</span>
+            <h3>HTML &amp; CSS</h3><p>Estrutura e primeiros estilos para páginas web.</p>
+            <span class="tecnologia-nivel">Praticando</span>
+          </article>
+          <article class="tecnologia-card revelar">
+            <span class="tecnologia-numero">03</span><span class="tecnologia-icone icone-terminal" aria-hidden="true">$_</span>
+            <h3>Git &amp; GitHub</h3><p>Versionamento e organização dos meus projetos.</p>
+            <span class="tecnologia-nivel">Usando nos projetos</span>
+          </article>
+          <article class="tecnologia-card tecnologia-aprendizado revelar">
+            <span class="tecnologia-numero">04</span><span class="tecnologia-icone icone-aprender" aria-hidden="true">+</span>
+            <h3>Também explorando</h3><p>Python, Java e C++ fazem parte dos próximos passos.</p>
+            <span class="tecnologia-nivel">Em aprendizado</span>
+          </article>
+        </div>
+        <div class="ferramentas-linha revelar">
+          <span>Também uso</span><span class="tag-ferramenta">Google Workspace</span><span class="tag-ferramenta">Google Planilhas</span><span class="tag-ferramenta">Excel intermediário</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao projetos" id="projetos">
+      <div class="container">
+        <div class="projetos-cabecalho revelar">
+          <div class="cabecalho-secao">
+            <p class="sobretitulo">03 / projetos</p>
+            <h2>Ideias que viraram<br><span class="texto-destaque">projetos.</span></h2>
+          </div>
+          <p class="secao-intro">Conheça alguns projetos que desenvolvi. Os que tiveram ajuda de inteligência artificial estão identificados nos cards.</p>
+        </div>
+        <div class="projetos-grade">
+          <article class="projeto-card revelar">
+            <div class="projeto-capa capa-forum"><img class="projeto-imagem" src="assets/forum-brazuca.png" alt="Tela de acesso e cadastro do Fórum Brazuca RP" loading="lazy"><span class="capa-sinal">01</span><span class="capa-legenda">comunidade · roleplay</span></div>
+            <div class="projeto-conteudo">
+              <div class="projeto-tags"><span>Node.js</span><span>MySQL</span><span class="tag-ia">IA em partes do projeto</span></div>
+              <h3>Fórum Brazuca RP</h3>
+              <p>Fórum integrado aos dados do servidor de roleplay, com acesso de jogadores, whitelist e informações dos personagens. Desenvolvido em parceria; partes do front-end e back-end tiveram auxílio de IA, com revisão e integração da equipe.</p>
+              <a href="https://github.com/Emanoel-de-Jesus/Forum_Brazuca_city" target="_blank" rel="noreferrer" class="projeto-link">Ver projeto no GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="projeto-card revelar">
+            <div class="projeto-capa capa-perfil"><img class="projeto-imagem" src="assets/perfil-github.png" alt="README do perfil pessoal de Emanoel no GitHub" loading="lazy"><span class="capa-sinal">02</span><span class="capa-legenda">perfil · apresentação</span></div>
+            <div class="projeto-conteudo">
+              <div class="projeto-tags"><span>GitHub</span><span>Markdown</span><span class="tag-ia">Feito com apoio de IA</span></div>
+              <h3>Meu perfil no GitHub</h3>
+              <p>Uma apresentação pessoal em estilo terminal, com minha trajetória, tecnologias, interesses e formas de contato. Criada com auxílio de inteligência artificial.</p>
+              <a href="https://github.com/Emanoel-de-Jesus/Emanoel-de-Jesus" target="_blank" rel="noreferrer" class="projeto-link">Ver projeto no GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <a class="botao botao-secundario botao-repositorio revelar" href="https://github.com/Emanoel-de-Jesus" target="_blank" rel="noreferrer">Ver meu perfil no GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="secao trajetoria" id="trajetoria">
+      <div class="container">
+        <div class="cabecalho-secao revelar">
+          <p class="sobretitulo">04 / de onde eu venho</p>
+          <h2>Minha trajetória <span class="texto-destaque">até aqui.</span></h2>
+        </div>
+        <div class="linha-tempo">
+          <article class="linha-item revelar"><span class="linha-ponto"></span><p class="linha-data">NOV 2024 — ATUALMENTE</p><div class="linha-detalhe"><h3>Aprendiz em Tecnologia Educacional</h3><p class="linha-local">Prefeitura Municipal de Bertioga · Depto. de Gestão de Tecnologia Educacional</p><p>Atuo com organização de dados, provisionamento de acessos e contas, automação de planilhas no Google Workspace e inventário tecnológico de mais de 1.400 dispositivos.</p></div></article>
+          <article class="linha-item revelar"><span class="linha-ponto"></span><p class="linha-data">EM ANDAMENTO</p><div class="linha-detalhe"><h3>Análise e Desenvolvimento de Sistemas</h3><p class="linha-local">Universidade Estácio de Sá · 1º de 5 períodos</p><p>Estudando desenvolvimento de software, lógica de programação e fundamentos de tecnologia.</p></div></article>
+          <article class="linha-item revelar"><span class="linha-ponto"></span><p class="linha-data">2025</p><div class="linha-detalhe"><h3>Ensino Médio concluído</h3><p class="linha-local">E.E. Jardim Vicente de Carvalho</p><p>Também concluí cursos de Excel Intermediário e Noções Básicas de Atendimento ao Cidadão pela Escola Virtual ENAP.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="container contato-inner revelar">
+        <p class="sobretitulo">05 / próximo passo</p>
+        <h2>Vamos construir<br><span class="texto-destaque">algo legal juntos?</span></h2>
+        <p class="contato-descricao">Estou aberto a oportunidades de estágio e a conhecer pessoas da área. Se quiser trocar uma ideia, é só me chamar.</p>
+        <a class="botao botao-principal botao-email" href="mailto:Emanoeljesus610@gmail.com">Emanoeljesus610@gmail.com <span aria-hidden="true">↗</span></a>
+        <button class="botao botao-secundario botao-copiar" id="botao-copiar" type="button">Copiar e-mail</button>
+        <div class="contato-redes">
+          <a href="https://www.linkedin.com/in/emanoel-de-jesus-barbosa-santos-/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Emanoel-de-Jesus" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="tel:+5513997327502">13 99732-7502</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="voltar-topo" id="voltar-topo" href="#inicio" aria-label="Voltar ao topo">↑</a>
+
+  <footer class="rodape">
+    <div class="container rodape-inner"><a class="marca" href="#inicio"><span class="marca-simbolo">&lt;/&gt;</span><span>emanoel<span class="marca-ponto">.</span></span></a><p>Feito com cuidado, curiosidade e algumas linhas de código.</p><span>© <span id="ano-atual"></span> Emanoel de Jesus</span></div>
+  </footer>
+</body>
+</html>
